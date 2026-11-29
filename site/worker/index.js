@@ -1,4 +1,4 @@
-const TAG = "e2e-a-afb76b55";
+const TAG = "e2e-b-afb76b55";
 const DROPPED = { "set-cookie": "app_probe=1; Path=/; Secure", "access-control-allow-origin": "*", "access-control-allow-credentials": "true", "cache-control": "public, max-age=3600", "x-app-probe": "1" };
 const json = (value) => new Response(JSON.stringify(value), { status: 200, headers: { "content-type": "application/json", ...DROPPED } });
 export default {
